@@ -1,0 +1,32 @@
+Real-Time Chat (Full-stack, Real-time)
+What to Build
+Create a backend service that supports real-time chat messaging. The service should allow multiple clients to connect, send messages, and receive broadcasts from other clients in real time.
+Requirements
+Implement real-time message delivery using WebSockets or Server-Sent Events (SSE).
+Provide an endpoint or mechanism for clients to:
+Establish a real-time connection.
+Send chat messages.
+Receive chat messages broadcasted by the server.
+Define and enforce a typed message contract (e.g., sender, message text, timestamp).
+Expected Output
+A fully functional backend server exposing:
+A WebSocket or SSE endpoint for real-time communication.
+A message handling/broadcasting system that distributes messages to all connected clients.
+Graceful handling of:
+Client reconnections.
+Connection lifecycle events.
+Error scenarios.
+Goals
+Demonstrate:
+Real-time streaming capabilities.
+Reliable message broadcasting.
+Strong message schema validation.
+Efficient state and connection management.
+Ensure messages are delivered quickly, consistently, and without duplication.
+Tests Required
+Unit tests:
+Message validation.
+Broadcast logic.
+Integration tests:
+Multiple simulated clients connecting, sending, and receiving messages in real time.
+Connection handling and reconnection behavior.
